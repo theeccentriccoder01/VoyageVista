@@ -12,18 +12,18 @@ Welcome to VoyageVista, your ultimate destination for seamless international tra
 
 [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=flat)
-![Visitors](https://api.visitorbadge.io/api/Visitors?path=eccentriccoder01%2FVoyageVista%20&countColor=%23263759&style=flat)
-![GitHub Forks](https://img.shields.io/github/forks/eccentriccoder01/VoyageVista)
-![GitHub Repo Stars](https://img.shields.io/github/stars/eccentriccoder01/VoyageVista)
-![GitHub Contributors](https://img.shields.io/github/contributors/eccentriccoder01/VoyageVista)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/eccentriccoder01/VoyageVista)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/eccentriccoder01/VoyageVista)
-![GitHub Total Lines](https://sloc.xyz/github/eccentriccoder01/VoyageVista)
-![Github](https://img.shields.io/github/license/eccentriccoder01/VoyageVista)
-![GitHub Issues](https://img.shields.io/github/issues/eccentriccoder01/VoyageVista)
-![GitHub Closed Issues](https://img.shields.io/github/issues-closed-raw/eccentriccoder01/VoyageVista)
-![GitHub Pull Requests](https://img.shields.io/github/issues-pr/eccentriccoder01/VoyageVista)
-![GitHub Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/eccentriccoder01/VoyageVista)
+![Visitors](https://api.visitorbadge.io/api/Visitors?path=theeccentriccoder%2FVoyageVista%20&countColor=%23263759&style=flat)
+![GitHub Forks](https://img.shields.io/github/forks/theeccentriccoder/VoyageVista)
+![GitHub Repo Stars](https://img.shields.io/github/stars/theeccentriccoder/VoyageVista)
+![GitHub Contributors](https://img.shields.io/github/contributors/theeccentriccoder/VoyageVista)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/theeccentriccoder/VoyageVista)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/theeccentriccoder/VoyageVista)
+![GitHub Total Lines](https://sloc.xyz/github/theeccentriccoder/VoyageVista)
+![Github](https://img.shields.io/github/license/theeccentriccoder/VoyageVista)
+![GitHub Issues](https://img.shields.io/github/issues/theeccentriccoder/VoyageVista)
+![GitHub Closed Issues](https://img.shields.io/github/issues-closed-raw/theeccentriccoder/VoyageVista)
+![GitHub Pull Requests](https://img.shields.io/github/issues-pr/theeccentriccoder/VoyageVista)
+![GitHub Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/theeccentriccoder/VoyageVista)
  </p>
  </div>
 
@@ -61,7 +61,7 @@ Welcome to VoyageVista, your ultimate destination for seamless international tra
 Gratitude is extended to these amazing individuals 💜
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/eccentriccoder01"><img src="https://avatars.githubusercontent.com/u/121952662?v=4" width="100px;" alt=""/><br /><sub><b>Sagnik Chakraborty</b></sub></a><br /><br><a href="#maintenance-Tlazypanda" title="Maintenance"><a href="https://github.com/eccentriccoder01" target="blank"><img align="center" src="https://github.com/abhraneel2004/socialite_fork/assets/115551450/826c42f3-5f22-463c-8656-339ef95e8907"  height="30" width="30" /></a></a><br></td>
+    <td align="center"><a href="https://github.com/theeccentriccoder"><img src="https://avatars.githubusercontent.com/u/121952662?v=4" width="100px;" alt=""/><br /><sub><b>Sagnik Chakraborty</b></sub></a><br /><br><a href="#maintenance-Tlazypanda" title="Maintenance"><a href="https://github.com/theeccentriccoder" target="blank"><img align="center" src="https://github.com/abhraneel2004/socialite_fork/assets/115551450/826c42f3-5f22-463c-8656-339ef95e8907"  height="30" width="30" /></a></a><br></td>
 
 <td align="center"><a href="https://github.com/AnitSarkar123"><img src="https://avatars.githubusercontent.com/u/135215478?v=4" width="100px;" alt=""/><br /><sub><b>Anit Sarkar</b></sub></a><br /><br><a title="Code"><a href="https://github.com/AnitSarkar123" target="blank"><img align="center" src="https://github.com/abhraneel2004/socialite_fork/assets/115551450/826c42f3-5f22-463c-8656-339ef95e8907"  height="30" width="30" /></a><br></td>
 
@@ -118,4 +118,5 @@ Thank you for entrusting VoyageVista with your travel needs. Bon voyage❕
 <h2>Let's start exploring </h2>
 <div align="center">
 <img src="https://media.giphy.com/media/l41m6oJBtKRm1NseA/giphy.gif" width="50%"></div>
+
 

@@ -46,7 +46,7 @@
 
 **9.** Setup a reference(remote) to the original repository to get all the changes from the remote.
 ```
-   git remote add upstream https://github.com/eccentriccoder01/VoyageVista.git
+   git remote add upstream https://github.com/theeccentriccoder/VoyageVista.git
 ```
 
 **10.** Check the remotes for this repository.
@@ -81,3 +81,4 @@ Here are a few things you can do that will increase the likelihood of your pull 
 - [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
 - [Using Pull Requests](https://help.github.com/articles/about-pull-requests/)
 - [GitHub Help](https://help.github.com)
+

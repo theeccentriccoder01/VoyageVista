@@ -80,7 +80,7 @@ const FooterPagePro = () => {
       <div className="footer-copyright text-center py-2 bg-light text-dark">
         <MDBContainer fluid>
           &copy; {new Date().getFullYear()} :{" "}
-          <a href="https://github.com/eccentriccoder01" style={{ color: 'blue' }}> www.VoyageVista.com<i>(non-existent)</i></a> All Rights Reserved.
+          <a href="https://github.com/theeccentriccoder" style={{ color: 'blue' }}> www.VoyageVista.com<i>(non-existent)</i></a> All Rights Reserved.
         </MDBContainer>
       </div>
     </MDBFooter>

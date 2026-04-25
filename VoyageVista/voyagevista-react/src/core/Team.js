@@ -64,7 +64,7 @@ export default function Team() {
                             <p className="text-justify px-3 py-2" style={{fontSize:"13px", color: "whitesmoke"}}>A BTech in IT undergraduate, a dynamic and aspiring enthusiast eager to explore and excel in the fields of <b>Front-End Web Development</b>, <b>Ethical Hacking</b> and <b>Embedded Systems</b>. Actively seeks opportunities to expand his skill set and gain hands-on experience. Also holds a deep fascination for <b>Quantum Computing</b>, <b>Astronomy</b> and the mysteries of the multiverse.</p>
                         </div>
                         <div className="text-center border-top border-success pt-3 pb-1" id="logoofcard">
-                        <a href="https://github.com/eccentriccoder01">
+                        <a href="https://github.com/theeccentriccoder">
                         <i className="fab fa-github fa-2x" aria-hidden="true"></i></a> &nbsp;&nbsp;&nbsp;
                         <a href="https://www.linkedin.com/in/sagnik-chakraborty-9aa473248"> <i class="fab fa-linkedin fa-2x" aria-hidden="true"></i>
                         </a>&nbsp;&nbsp;&nbsp;
@@ -128,3 +128,4 @@ export default function Team() {
         
     )
 }
+
